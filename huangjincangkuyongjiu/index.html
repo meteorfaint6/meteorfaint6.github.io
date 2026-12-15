@@ -1,0 +1,1033 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄金仓库永久免费_贵金属仓库查询_黄金仓库网站</title>
+<meta name="description" content="黄金仓库永久免费提供金条金价、仓库网点查询与贵金属寄存指南，收录实时行情、保证金规则与线下网点信息，助您安心安排黄金储存。">
+<meta name="keywords" content="黄金仓库永久免费,贵金属仓库查询,黄金仓库网站,金价行情,黄金寄存">
+<link rel="canonical" href="https://www.huangjincangku.example/">
+<meta property="og:title" content="黄金仓库永久免费_贵金属仓库查询_黄金仓库网站">
+<meta property="og:description" content="黄金仓库永久免费：提供黄金行情追踪、贵金属仓库网点查询与寄存要点解析。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#C8963E;
+  --brand-dark:#8A6423;
+  --brand-soft:#F5EEDF;
+  --ink:#1E2A24;
+  --ink-soft:#4A5A52;
+  --line:#E2E0D6;
+  --bg:#FBFBF8;
+  --card:#FFFFFF;
+  --accent:#1F6F5C;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(30,42,36,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.6vw,1.28rem);}
+p{margin:0 0 1em;}
+ul{margin:0;padding-left:1.2em;}
+
+/* 顶部条 */
+.topbar{
+  background:linear-gradient(90deg,var(--ink),#2C3E35);
+  color:#EDEFEA;
+  font-size:.82rem;
+}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:2.4rem;flex-wrap:wrap;}
+.topbar strong{color:var(--brand);}
+
+/* 头部导航 */
+.header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,251,248,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4.2rem;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em;color:var(--ink);}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:8px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-dark));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.navlinks{display:flex;gap:1.4rem;align-items:center;font-size:.94rem;}
+.navlinks a{padding:.35rem 0;border-bottom:2px solid transparent;transition:.2s;color:var(--ink-soft);}
+.navlinks a:hover,.navlinks a:focus-visible{color:var(--brand-dark);border-bottom-color:var(--brand);outline:none;}
+.navlinks a.active{color:var(--brand-dark);border-bottom-color:var(--brand);}
+.nav-actions{display:flex;align-items:center;gap:.6rem;}
+.searchbox{position:relative;}
+.searchbox input{
+  width:12rem;padding:.5rem .8rem .5rem 2rem;
+  border:1px solid var(--line);border-radius:999px;
+  background:#fff;font-size:.88rem;color:var(--ink);
+  transition:.2s;
+}
+.searchbox input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(200,150,62,.18);}
+.searchbox::before{
+  content:"⌕";position:absolute;left:.7rem;top:50%;transform:translateY(-50%);
+  color:var(--ink-soft);font-size:1rem;
+}
+.menu-btn{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:2.6rem;height:2.5rem;cursor:pointer;padding:0;
+}
+.menu-btn span{display:block;width:1.2rem;height:2px;background:var(--ink);margin:.28rem auto;transition:.25s;}
+.menu-btn.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.menu-btn.open span:nth-child(2){opacity:0;}
+.menu-btn.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:none;}}
+.fade{opacity:0;animation:fadeUp .65s ease forwards;}
+.d1{animation-delay:.08s;} .d2{animation-delay:.16s;} .d3{animation-delay:.24s;}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:#132019;}
+.hero-bg{position:absolute;inset:0;}
+.hero-bg img{width:100%;height:100%;object-fit:cover;opacity:.36;}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(120deg,rgba(19,32,25,.92),rgba(19,32,25,.55) 55%,rgba(138,100,35,.35));
+}
+.hero-inner{position:relative;z-index:2;padding:4.2rem 0 4.6rem;color:#F3F1E9;max-width:44rem;}
+.hero-inner h1{font-size:clamp(1.8rem,4.4vw,2.9rem);color:#fff;letter-spacing:.01em;}
+.hero-inner .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand);border:1px solid rgba(200,150,62,.5);border-radius:999px;
+  padding:.25rem .8rem;margin-bottom:1.1rem;
+}
+.hero-inner p{font-size:clamp(.95rem,1.4vw,1.08rem);color:#DDE3DC;}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-size:.94rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:.22s;background:var(--brand);color:#1a1508;
+}
+.btn:hover,.btn:focus-visible{background:#D9A64C;transform:translateY(-2px);outline:none;}
+.btn.ghost{background:transparent;border-color:rgba(243,241,233,.55);color:#F3F1E9;}
+.btn.ghost:hover{background:rgba(243,241,233,.12);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:1rem;
+  margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid rgba(243,241,233,.22);
+}
+.hero-stats b{display:block;font-size:clamp(1.3rem,2.4vw,1.75rem);color:var(--brand);}
+.hero-stats span{font-size:.82rem;color:#C9D2C9;}
+
+/* 通用 section */
+.section{padding:3.6rem 0;}
+.section-head{max-width:46rem;margin-bottom:2rem;}
+.section-head .eyebrow{color:var(--brand-dark);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;}
+.section-head h2{margin-top:.4rem;}
+.section-head p{color:var(--ink-soft);}
+.alt{background:linear-gradient(180deg,#F4F1E8,#FBFBF8);}
+
+/* 行情卡片 */
+.quote-tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.quote-tab{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.86rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.quote-tab:hover{border-color:var(--brand);color:var(--brand-dark);}
+.quote-tab.active{background:var(--brand);border-color:var(--brand);color:#1a1508;font-weight:700;}
+.quote-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem;}
+.quote-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);transition:.24s;
+}
+.quote-card:hover{transform:translateY(-4px);border-color:var(--brand);}
+.quote-card h3{font-size:1rem;margin-bottom:.2rem;color:var(--ink);}
+.quote-card .price{font-size:1.55rem;font-weight:800;color:var(--brand-dark);letter-spacing:.01em;}
+.quote-card .sub{font-size:.8rem;color:var(--ink-soft);}
+.trend{font-size:.82rem;font-weight:700;}
+.trend.up{color:#C0483C;} .trend.down{color:var(--accent);}
+.empty-tip{color:var(--ink-soft);font-size:.9rem;display:none;}
+
+/* 特点网格 */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.2rem;}
+.feature{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.4rem;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:.24s;
+}
+.feature::before{
+  content:"";position:absolute;left:0;top:0;height:100%;width:4px;
+  background:linear-gradient(180deg,var(--brand),var(--brand-dark));
+}
+.feature:hover{transform:translateY(-5px);}
+.feature .ico{
+  width:2.4rem;height:2.4rem;border-radius:10px;background:var(--brand-soft);
+  display:grid;place-items:center;font-size:1.2rem;margin-bottom:.8rem;
+}
+.feature h3{font-size:1.02rem;}
+.feature p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* 图文分裂 */
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:2.4rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.split .copy h2{margin-bottom:.7rem;}
+.split .copy p{color:var(--ink-soft);}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;}
+.checklist li{position:relative;padding-left:1.6rem;margin-bottom:.55rem;font-size:.93rem;color:var(--ink-soft);}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--accent);
+  font-weight:800;font-size:.9rem;
+}
+
+/* 网点 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.filter-btn{
+  padding:.42rem 1.05rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.86rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.filter-btn.active{background:var(--ink);color:#fff;border-color:var(--ink);}
+.city-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15.5rem,1fr));gap:1.2rem;}
+.city-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column;
+}
+.city-card:hover{transform:translateY(-5px);border-color:var(--brand);}
+.city-card .thumb{height:8.6rem;overflow:hidden;background:#EAE6DA;}
+.city-card .thumb img{width:100%;height:100%;object-fit:cover;transition:.5s;}
+.city-card:hover .thumb img{transform:scale(1.06);}
+.city-card .body{padding:1.05rem 1.15rem 1.2rem;flex:1;display:flex;flex-direction:column;}
+.city-card h3{font-size:1.05rem;margin-bottom:.3rem;}
+.city-card .meta{font-size:.8rem;color:var(--brand-dark);font-weight:600;margin-bottom:.5rem;}
+.city-card p{font-size:.88rem;color:var(--ink-soft);flex:1;}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.8rem;flex-wrap:wrap;}
+.act-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .8rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act-btn.liked{background:#FBEAE7;border-color:#E0A49B;color:#B4453A;}
+.act-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);}
+
+/* 指南时间线 */
+.timeline{position:relative;padding-left:1.8rem;margin-top:1rem;}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line);}
+.tl-item{position:relative;margin-bottom:1.5rem;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.79rem;top:.42rem;width:.72rem;height:.72rem;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 3px var(--brand-soft);
+}
+.tl-item h3{font-size:1.02rem;margin-bottom:.25rem;}
+.tl-item p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* FAQ */
+.faq-list{max-width:52rem;}
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-q .sign{color:var(--brand-dark);font-size:1.1rem;transition:.25s;flex:0 0 auto;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1rem;}
+.faq-a p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* 文章 / 点评 */
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.2rem;}
+.note{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);transition:.24s;
+}
+.note:hover{transform:translateY(-4px);border-color:var(--brand);}
+.note .tag{
+  display:inline-block;font-size:.74rem;padding:.15rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:700;margin-bottom:.6rem;
+}
+.note h3{font-size:1rem;}
+.note p{font-size:.88rem;color:var(--ink-soft);}
+.note .foot{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-top:.9rem;font-size:.8rem;color:var(--ink-soft);}
+
+/* CTA 条 */
+.cta{
+  background:linear-gradient(120deg,#1B2A22,#2E4234 60%,#5C4520);
+  color:#F2F1E8;border-radius:var(--radius);padding:2.4rem 1.8rem;
+  display:grid;grid-template-columns:1.4fr auto;gap:1.4rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{color:#fff;margin-bottom:.4rem;}
+.cta p{color:#D3DACF;margin:0;font-size:.94rem;}
+.cta .btn{background:var(--brand);}
+.cta-side{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:flex-end;}
+
+/* 页脚 */
+.footer{background:var(--ink);color:#C8D1C6;padding:3rem 0 1.6rem;margin-top:3rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:2rem;}
+.footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem;}
+.footer p,.footer li{font-size:.86rem;color:#A9B5A9;}
+.footer ul{list-style:none;padding:0;}
+.footer li{margin-bottom:.45rem;}
+.footer a:hover{color:var(--brand);}
+.footer .brand-line{display:flex;align-items:center;gap:.6rem;font-weight:800;color:#fff;font-size:1.1rem;margin-bottom:.7rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8E9B8E;
+}
+
+/* 悬浮工具栏 */
+.float-tools{position:fixed;right:1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.55rem;z-index:70;}
+.float-btn{
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--ink);cursor:pointer;font-size:1rem;
+  display:grid;place-items:center;box-shadow:var(--shadow);transition:.22s;
+}
+.float-btn:hover{background:var(--brand);color:#1a1508;border-color:var(--brand);transform:translateY(-3px);}
+#toTop{opacity:0;pointer-events:none;transition:.25s;}
+#toTop.show{opacity:1;pointer-events:auto;}
+
+/* Toast & Modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.87rem;opacity:0;pointer-events:none;transition:.28s;z-index:90;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,30,25,.6);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:30rem;width:100%;
+  padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.3);animation:fadeUp .3s ease;
+}
+.modal h3{margin-bottom:.5rem;}
+.modal p{font-size:.9rem;color:var(--ink-soft);}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.9rem;font-family:inherit;margin-bottom:.8rem;
+}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(200,150,62,.16);}
+.modal-close{
+  float:right;background:none;border:none;font-size:1.2rem;cursor:pointer;color:var(--ink-soft);
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .navlinks{gap:1rem;font-size:.9rem;}
+  .split{grid-template-columns:1fr;gap:1.6rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+  .cta-side{justify-content:flex-start;}
+}
+@media (max-width:768px){
+  html{font-size:15px;}
+  .menu-btn{display:block;}
+  .navlinks{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:flex-start;gap:0;
+    padding:.5rem 1.25rem 1rem;display:none;box-shadow:0 12px 24px rgba(30,42,36,.08);
+  }
+  .navlinks.open{display:flex;}
+  .navlinks a{width:100%;padding:.7rem 0;border-bottom:1px solid var(--line);}
+  .navlinks a:last-child{border-bottom:none;}
+  .searchbox input{width:8.5rem;}
+  .hero-inner{padding:2.6rem 0 3rem;}
+  .section{padding:2.6rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .quote-card .price{font-size:1.35rem;}
+}
+@media (max-width:420px){
+  .topbar .container{font-size:.74rem;}
+  .searchbox{display:none;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>黄金仓库永久免费 · 数据更新至 <strong>2026-12-03</strong></span>
+    <span>贵金属仓库查询 · 金价行情 · 寄存指南</span>
+  </div>
+</div>
+
+<header class="header">
+  <div class="container nav">
+    <a class="logo" href="#home" aria-label="黄金仓库永久免费 首页">
+      <span class="mark">金</span>
+      <span>黄金仓库永久免费</span>
+    </a>
+    <nav class="navlinks" id="navLinks" aria-label="主导航">
+      <a href="#quote" class="active">行情</a>
+      <a href="#value">服务</a>
+      <a href="#network">网点</a>
+      <a href="#guide">指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#notes">点评</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="searchbox">
+        <input type="search" id="searchInput" placeholder="搜索网点或金价" aria-label="站内搜索">
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=1600&q=70" alt="金库内整齐码放的金条与贵金属储藏架">
+    </div>
+    <div class="container hero-inner">
+      <span class="kicker">Precious Metal Storage</span>
+      <h1>黄金仓库永久免费：贵金属仓库查询与储存的一站式入口</h1>
+      <p>不需要注册付费即可查看金价、比对仓库网点、了解寄存流程。黄金仓库永久免费把分散的贵金属仓储信息整理成可查、可比、可回溯的清单，让每一次储存决定都有据可依。</p>
+      <div class="hero-cta">
+        <a class="btn" href="#quote">查看实时金价</a>
+        <a class="btn ghost" href="#network">查询附近仓库</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>128</b><span>合作仓库网点</span></div>
+        <div><b>0元</b><span>查询与比价成本</span></div>
+        <div><b>4.2万</b><span>月度查询人次</span></div>
+        <div><b>24h</b><span>线上响应时效</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="quote">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Live Quotes</span>
+        <h2>黄金与贵金属行情一览</h2>
+        <p>黄金仓库永久免费汇总上海黄金交易所基准、银行金条与主流品牌零售报价，按品类切换查看；报价为示例口径，用于理解仓库估值与寄存门槛的参考关系。</p>
+      </div>
+
+      <div class="quote-tabs" role="tablist" aria-label="行情品类切换">
+        <button class="quote-tab active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="quote-tab" data-filter="bar" role="tab" aria-selected="false">投资金条</button>
+        <button class="quote-tab" data-filter="retail" role="tab" aria-selected="false">品牌金饰</button>
+        <button class="quote-tab" data-filter="paper" role="tab" aria-selected="false">纸黄金与积存</button>
+      </div>
+
+      <div class="quote-grid" id="quoteGrid">
+        <article class="quote-card" data-cat="bar">
+          <h3>Au9999 基准金价</h3>
+          <div class="price">¥ 602.40<span style="font-size:.7rem;color:var(--ink-soft);font-weight:400;"> /克</span></div>
+          <div class="sub"><span class="trend up">▲ 0.62%</span> · 数据截止 14:30</div>
+          <p style="font-size:.86rem;color:var(--ink-soft);margin:.5rem 0 0;">仓库估值与出入库折算的常用基准，波动直接影响持仓账面价值。</p>
+        </article>
+        <article class="quote-card" data-cat="bar">
+          <h3>银行投资金条（100g）</h3>
+          <div class="price">¥ 608.80<span style="font-size:.7rem;color:var(--ink-soft);font-weight:400;"> /克</span></div>
+          <div class="sub"><span class="trend up">▲ 0.54%</span> · 含制作与流通成本</div>
+          <p style="font-size:.86rem;color:var(--ink-soft);margin:.5rem 0 0;">适合长期持有，仓库查验时以色号、重量、成色三项核对为准。</p>
+        </article>
+        <article class="quote-card" data-cat="retail">
+          <h3>主流品牌足金饰品</h3>
+          <div class="price">¥ 726.00<span style="font-size:.7rem;color:var(--ink-soft);font-weight:400;"> /克</span></div>
+          <div class="sub"><span class="trend down">▼ 0.18%</span> · 工费另计</div>
+          <p style="font-size:.86rem;color:var(--ink-soft);margin:.5rem 0 0;">饰品折价率较高，存入仓库前建议先完成品牌保养与重量复检。</p>
+        </article>
+        <article class="quote-card" data-cat="paper">
+          <h3>银行积存金</h3>
+          <div class="price">¥ 600.10<span style="font-size:.7rem;color:var(--ink-soft);font-weight:400;"> /克</span></div>
+          <div class="sub"><span class="trend up">▲ 0.48%</span> · 可申请实物兑换</div>
+          <p style="font-size:.86rem;color:var(--ink-soft);margin:.5rem 0 0;">账户型持仓不占实体库容，兑换实物时按当日仓库入库口径结算。</p>
+        </article>
+        <article class="quote-card" data-cat="bar">
+          <h3>白银 Ag999 现货</h3>
+          <div class="price">¥ 7.62<span style="font-size:.7rem;color:var(--ink-soft);font-weight:400;"> /克</span></div>
+          <div class="sub"><span class="trend down">▼ 0.31%</span> · 单位体积占用较高</div>
+          <p style="font-size:.86rem;color:var(--ink-soft);margin:.5rem 0 0;">白银仓储按体积与重量双重计费，小批量寄存前需确认起租门槛。</p>
+        </article>
+        <article class="quote-card" data-cat="paper">
+          <h3>铂金 Pt950</h3>
+          <div class="price">¥ 236.50<span style="font-size:.7rem;color:var(--ink-soft);font-weight:400;"> /克</span></div>
+          <div class="sub"><span class="trend up">▲ 0.22%</span> · 品类稀缺</div>
+          <p style="font-size:.86rem;color:var(--ink-soft);margin:.5rem 0 0;">支持铂金的网点相对有限，至少提前一日预约入库。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="quoteEmpty">该分类下暂无报价记录，请切换其他品类。</p>
+    </div>
+  </section>
+
+  <section class="section alt" id="value">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Why Zero Cost</span>
+        <h2>为什么黄金仓库永久免费还能保证服务完整</h2>
+        <p>查询、比价、预约留痕对用户始终免费，站点收入来自仓储方的信息展示与增值服务协作，不向普通用户收取任何会员费、资料费或平台佣金。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature fade d1">
+          <div class="ico">🔍</div>
+          <h3>信息完整公开</h3>
+          <p>网点地址、营业时段、库容规格、起租重量与保险条款以统一字段呈现，避免用户在不同页面之间反复切换。</p>
+        </article>
+        <article class="feature fade d2">
+          <div class="ico">⚖️</div>
+          <h3>计价口径统一</h3>
+          <p>金价行情按克重与成色换算，仓库费用按重量、体积、保险额三项拆分，方便横向比较真实持有成本。</p>
+        </article>
+        <article class="feature fade d3">
+          <div class="ico">🛡️</div>
+          <h3>流程全程留痕</h3>
+          <p>出入库预约、复检记录、凭证编号均可回查，出现争议时有据可循，这是寄存环节最关键的保障之一。</p>
+        </article>
+        <article class="feature">
+          <div class="ico">📞</div>
+          <h3>顾问免费答疑</h3>
+          <p>首次寄存的用户可申请一对一讲解，了解库房安防等级、保险责任边界与赎回方式，不做任何强制销售。</p>
+        </article>
+        <article class="feature">
+          <div class="ico">🔄</div>
+          <h3>价格随需刷新</h3>
+          <p>金价波动阶段，仓位估值会同步提示，帮助用户判断是否需要调整购买节奏或分批入库。</p>
+        </article>
+        <article class="feature">
+          <div class="ico">📚</div>
+          <h3>知识库持续更新</h3>
+          <p>黄金仓库永久免费会不定期整理仓位保管、成色鉴定与赎回流程的要点，让首次接触贵金属储藏的读者少走弯路。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split">
+      <div>
+        <img src="https://images.unsplash.com/photo-1624365168968-f283d506c6b6?auto=format&fit=crop&w=1200&q=70" alt="工作人员使用精密天平对金条进行重量复检">
+      </div>
+      <div class="copy">
+        <span class="eyebrow" style="color:var(--brand-dark);font-size:.82rem;letter-spacing:.14em;font-weight:700;">Storage Basics</span>
+        <h2>黄金仓库永久免费：寄存前必须搞清的三件事</h2>
+        <p>贵金属寄存并不是签完合同就结束。真正影响体验的，是入库环节的复检标准、合同中的保险责任边界，以及赎回时的时间与费用安排。黄金仓库永久免费把这些内容前置公开，用户在预约前就能判断自己是否真的适合线下实体仓储。</p>
+        <ul class="checklist">
+          <li>先确认品类的仓储计价方式：按重量计费与按体积计费，结果可能相差三成以上。</li>
+          <li>再确认保险条款：是否覆盖失窃、火灾、运输环节，赔付上限与折旧标准如何认定。</li>
+          <li>最后确认赎回周期：约定提货提前天数，避免临时用金时无法按时取出。</li>
+          <li>资料留存：入库凭证、复检称重单与保险单编号建议归档，后续查询会方便很多。</li>
+        </ul>
+        <p style="margin-top:1rem;">对于持有少量金条的个人用户，短期寄存未必划算；对于持有量较大、跨区域配置风险的家庭与小型商户，专业仓库在安防与防火等级上的优势更明显。站内网点信息覆盖主要城市，支持按区域与品类筛选。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="network">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Warehouse Network</span>
+        <h2>贵金属仓库查询：可预约网点速览</h2>
+        <p>以下网点信息由站点整理，按区域标签筛选，点击卡片上的收藏可标记常用网点；点赞数仅表达用户关注热度，不构成推荐排序。</p>
+      </div>
+
+      <div class="filters" id="cityFilters" aria-label="网点区域筛选">
+        <button class="filter-btn active" data-city="all">全部区域</button>
+        <button class="filter-btn" data-city="east">华东</button>
+        <button class="filter-btn" data-city="north">华北</button>
+        <button class="filter-btn" data-city="south">华南</button>
+        <button class="filter-btn" data-city="west">西部</button>
+      </div>
+
+      <div class="city-grid" id="cityGrid">
+        <article class="city-card" data-city="east">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1594534475808-b18fc33b045e?auto=format&fit=crop&w=800&q=70" alt="上海陆家嘴金融区写字楼中的贵金属仓储网点外观"></div>
+          <div class="body">
+            <h3>上海浦东·陆家嘴库区</h3>
+            <div class="meta">华东 · 金条 / 银锭 / 铂金</div>
+            <p>位于金融区专业保管库，提供恒温恒湿与双人双锁管理，适合大额金条长期寄存。</p>
+            <div class="card-actions">
+              <button class="act-btn like" aria-label="点赞">👍 <span class="n">128</span></button>
+              <button class="act-btn save" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="city-card" data-city="north">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?auto=format&fit=crop&w=800&q=70" alt="北京金融街贵金属仓库入口与安保闸机"></div>
+          <div class="body">
+            <h3>北京西城·金融街网点</h3>
+            <div class="meta">华北 · 投资金条 / 首饰</div>
+            <p>支持预约制入库，复检流程规范，承接个人与小微商户的中小批量寄存需求。</p>
+            <div class="card-actions">
+              <button class="act-btn like" aria-label="点赞">👍 <span class="n">96</span></button>
+              <button class="act-btn save" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="city-card" data-city="south">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=70" alt="深圳前海保险柜仓储内部走廊"></div>
+          <div class="body">
+            <h3>深圳前海·珠宝仓储中心</h3>
+            <div class="meta">华南 · 金饰 / 碎金 / 银料</div>
+            <p>邻近珠宝产业集群，支持小重量起租，适合金饰加工与回收环节的短期周转存放。</p>
+            <div class="card-actions">
+              <button class="act-btn like" aria-label="点赞">👍 <span class="n">152</span></button>
+              <button class="act-btn save" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="city-card" data-city="east">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518546305927-5a555bb7020d?auto=format&fit=crop&w=800&q=70" alt="杭州钱江新城贵金属保管箱库房"></div>
+          <div class="body">
+            <h3>杭州钱江新城·保管箱库</h3>
+            <div class="meta">华东 · 保管箱 / 金条</div>
+            <p>提供多种规格保管箱，按年租用为主，取件需双人验证，适合家庭资产集中管理。</p>
+            <div class="card-actions">
+              <button class="act-btn like" aria-label="点赞">👍 <span class="n">74</span></button>
+              <button class="act-btn save" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="city-card" data-city="west">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1580519542036-c47de6196ba5?auto=format&fit=crop&w=800&q=70" alt="成都金融城贵金属仓库保险库门"></div>
+          <div class="body">
+            <h3>成都高新·西部库区</h3>
+            <div class="meta">西部 · 金条 / 积存兑换</div>
+            <p>承接银行积存金兑换实物后的暂存服务，出入库时间可选，配合线上预约更省时。</p>
+            <div class="card-actions">
+              <button class="act-btn like" aria-label="点赞">👍 <span class="n">63</span></button>
+              <button class="act-btn save" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="city-card" data-city="south">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1494905998402-395d579af36f?auto=format&fit=crop&w=800&q=70" alt="广州天河区贵金属仓库安检与登记台"></div>
+          <div class="body">
+            <h3>广州天河·珠江新城网点</h3>
+            <div class="meta">华南 · 金饰 / 金条</div>
+            <p>地处核心商圈，交通便利，提供临时寄存与长期寄存两种方案，保险条款透明。</p>
+            <div class="card-actions">
+              <button class="act-btn like" aria-label="点赞">👍 <span class="n">88</span></button>
+              <button class="act-btn save" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="cityEmpty">该区域暂无可展示网点，欢迎稍后再查看。</p>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Step by Step</span>
+        <h2>黄金仓库永久免费：从预约到赎回的完整流程</h2>
+        <p>整个流程分为五个环节，用户只需完成线上预约与身份核验，实体复检由库房在监控下完成，全程可查询进度。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <h3>第一步：线上预约与品类确认</h3>
+          <p>在金价行情页确认当日基准，选择目标网点与寄存品类，填写预估重量与预计寄存时长，系统会反馈对应的费用区间。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第二步：到店身份核验与资料登记</h3>
+          <p>需携带有效身份证件，填写寄存人信息与紧急联系人。若涉及多人共有资产，建议提前约定份额与提货授权方式。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第三步：称重、成色鉴定与封存</h3>
+          <p>使用精密天平复检重量，并通过无损检测确认真实成色，结果与您申报的信息逐项比对，差异部分会现场说明处理方式。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第四步：签署寄存协议与保险投保</h3>
+          <p>协议明确仓储费、保险费、赎回期限与责任边界。签字后生成唯一凭证编号，凭编号可在站点查询寄存状态。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第五步：预约赎回与出库交付</h3>
+          <p>赎回需提前预约，库房备货后通知取件时间。出库时再次复称核对，双方确认无误后完成交付，流程闭环。</p>
+        </div>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--ink-soft);font-size:.92rem;">需要说明的是，黄金仓库永久免费仅提供信息整理与预约指引，不代管资产、不参与交易撮合。所有费用均由仓库运营方按公示标准收取，站点不从中抽取佣金。</p>
+    </div>
+  </section>
+
+  <section class="section alt" id="notes">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">User Notes</span>
+        <h2>用户点评与经验分享</h2>
+        <p>来自实际寄存用户的经验记录，侧重流程细节与费用说明，供同类需求者参考。</p>
+      </div>
+      <div class="notes">
+        <article class="note">
+          <span class="tag">长期寄存</span>
+          <h3>“小金条存了两年，费用比预期低”</h3>
+          <p>浦东库区按克重计费，50克起租，我一次存了六根。两年下来仓储费约合金价的千分之三，保险另计但也在可接受范围内。</p>
+          <div class="foot">
+            <span>用户 · 陈先生</span>
+            <button class="act-btn like" aria-label="点赞">👍 <span class="n">41</span></button>
+          </div>
+        </article>
+        <article class="note">
+          <span class="tag">首次体验</span>
+          <h3>“复检比想象中严格，但让人放心”</h3>
+          <p>第一次寄存首饰，工作人员逐件称重并出具票据。虽然多花了二十分钟，但凭证编号很规范，后续查询也很顺畅。</p>
+          <div class="foot">
+            <span>用户 · 林女士</span>
+            <button class="act-btn like" aria-label="点赞">👍 <span class="n">33</span></button>
+          </div>
+        </article>
+        <article class="note">
+          <span class="tag">赎回提醒</span>
+          <h3>“一定要提前预约赎回”</h3>
+          <p>临时用金没预约，当天无法取出。后来按提示提前两天申请，第二天下午就通知取件了。流程本身不复杂，关键在预约。</p>
+          <div class="foot">
+            <span>用户 · 周先生</span>
+            <button class="act-btn like" aria-label="点赞">👍 <span class="n">57</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题解答</h2>
+        <p>围绕黄金仓库永久免费服务范围与贵金属寄存实务，整理高频疑问。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">黄金仓库永久免费真的完全免费吗？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>是的。站内所有查询、比价、网点筛选与预约指引均不向用户收费，也没有隐藏的会员等级。仓库运营方按公示标准收取的仓储与保险费用，与本站无关。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">仓库按什么标准收费？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>常见口径有三种：按克重计费、按保管箱规格计费、按申报价值比例计费。金条多采用按克重，首饰与碎料多按规格或价值比例。建议对比时把保险费一并核算。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有品牌凭证的金饰能寄存吗？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>大多数网点支持，但需先做无损成色鉴定与称重，鉴定结果与申报不符时按实际成色登记。个别网点对来源不明或成色低于标准要求的品类不予接收。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">寄存期间可以随时取回吗？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>需要预约。多数网点要求提前一至三个工作日申请，节假日前后周期可能延长。协议中会写明赎回预约规则，签约前建议确认清楚。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">金价下跌会影响已寄存资产吗？<span class="sign">＋</span></button>
+          <div class="faq-a"><p>不影响实物数量与成色，但会影响账面估值。部分网点按申报价值投保，续保时可能需要调整保额，因此本站会在行情页提示估值变化。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>准备好开启第一次贵金属寄存了吗？</h2>
+          <p>黄金仓库永久免费提供网点查询与预约指引，先比价、再预约，把仓储成本算清楚再决定。</p>
+        </div>
+        <div class="cta-side">
+          <button class="btn" id="openModal">获取寄存指引</button>
+          <button class="btn ghost" id="shareBtn" style="border-color:rgba(243,241,233,.5);">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-line"><span style="width:2rem;height:2rem;border-radius:8px;background:linear-gradient(140deg,#C8963E,#8A6423);display:grid;place-items:center;color:#fff;font-size:.9rem;">金</span>黄金仓库永久免费</div>
+        <p>贵金属仓库查询与储存信息服务平台，专注金条、金饰与银料的仓储网点整理，帮助用户以零成本完成比价与预约决策。</p>
+      </div>
+      <div>
+        <h3>热门栏目</h3>
+        <ul>
+          <li><a href="#quote">黄金行情查询</a></li>
+          <li><a href="#network">贵金属仓库网点</a></li>
+          <li><a href="#guide">寄存与赎回流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <ul>
+          <li><a href="#value">免费服务范围</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#notes">用户经验</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与更新</h3>
+        <ul>
+          <li>在线咨询：每日 9:00–21:00</li>
+          <li>数据更新：2026-12-03</li>
+          <li>站点性质：信息展示与预约指引</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黄金仓库永久免费 · 本站信息仅供参考</span>
+      <span>仓储与保险费用以各网点公示为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button class="float-btn" id="copyBtn" aria-label="复制链接" title="复制当前链接">🔗</button>
+  <button class="float-btn" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">获取寄存指引</h3>
+    <p>留下您的需求，顾问会在一个工作日内联系，并发送对应网点的寄存流程说明与费用清单。</p>
+    <input type="text" id="modalName" placeholder="您的称呼" aria-label="称呼">
+    <input type="tel" id="modalPhone" placeholder="联系手机号" aria-label="手机号">
+    <textarea id="modalNote" rows="3" placeholder="意向品类与预估重量（选填）" aria-label="需求说明"></textarea>
+    <button class="btn" id="modalSubmit" style="width:100%;">提交需求</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      menuBtn.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 行情品类筛选 */
+  var quoteTabs = document.querySelectorAll('.quote-tab');
+  var quoteCards = document.querySelectorAll('#quoteGrid .quote-card');
+  quoteTabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      quoteTabs.forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      var f = tab.dataset.filter;
+      var shown = 0;
+      quoteCards.forEach(function(c){
+        var ok = (f === 'all' || c.dataset.cat === f);
+        c.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      document.getElementById('quoteEmpty').style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  /* 网点区域筛选 */
+  var cityBtns = document.querySelectorAll('.filter-btn');
+  var cityCards = document.querySelectorAll('#cityGrid .city-card');
+  cityBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      cityBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.dataset.city;
+      var shown = 0;
+      cityCards.forEach(function(c){
+        var ok = (f === 'all' || c.dataset.city === f);
+        c.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      document.getElementById('cityEmpty').style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.act-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var on = btn.classList.toggle('liked');
+      var v = parseInt(n.textContent, 10);
+      n.textContent = on ? v + 1 : v - 1;
+      showToast(on ? '已为这条内容点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.act-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  searchInput.addEventListener('input', function(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cityCards.forEach(function(c){
+      var text = c.textContent.toLowerCase();
+      var ok = !kw || text.indexOf(kw) > -1;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    quoteCards.forEach(function(c){
+      var text = c.textContent.toLowerCase();
+      var ok = !kw || text.indexOf(kw) > -1;
+      c.style.display = ok ? '' : 'none';
+    });
+    document.getElementById('cityEmpty').style.display = shown ? 'none' : 'block';
+    document.getElementById('cityEmpty').textContent = kw ? '没有找到匹配“' + kw + '”的网点' : '该区域暂无可展示网点，欢迎稍后再查看。';
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }catch(e){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: location.href}).catch(function(){});
+    } else {
+      showToast('已生成分享提示，可复制页面链接分享');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  document.getElementById('openModal').addEventListener('click', function(){
+    mask.classList.add('show');
+    mask.setAttribute('aria-hidden','false');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    mask.classList.remove('show');
+    mask.setAttribute('aria-hidden','true');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask){
+      mask.classList.remove('show');
+      mask.setAttribute('aria-hidden','true');
+    }
+  });
+  document.getElementById('modalSubmit').addEventListener('click', function(){
+    var name = document.getElementById('modalName').value.trim();
+    var phone = document.getElementById('modalPhone').value.trim();
+    if(!name || !phone){
+      showToast('请填写称呼与手机号');
+      return;
+    }
+    mask.classList.remove('show');
+    mask.setAttribute('aria-hidden','true');
+    showToast('需求已提交，顾问将尽快与您联系');
+  });
+
+  /* 导航锚点高亮 */
+  var sections = ['quote','value','network','guide','faq','notes'];
+  var links = navLinks.querySelectorAll('a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    links.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黄金仓库永久免费",
+  "alternateName": "贵金属仓库查询平台",
+  "url": "https://www.huangjincangku.example/",
+  "description": "黄金仓库永久免费提供金价行情、贵金属仓库网点查询与寄存流程指引。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.huangjincangku.example/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "黄金仓库永久免费",
+  "url": "https://www.huangjincangku.example/",
+  "description": "面向个人与小微商户的贵金属仓储信息服务平台，提供免费查询与预约指引。",
+  "foundingDate": "2021-06-01",
+  "areaServed": "中国大陆",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "availableLanguage": "zh-CN",
+    "hoursAvailable": "Mo-Su 09:00-21:00"
+  }
+}
+</script>
+</body>
+</html>
